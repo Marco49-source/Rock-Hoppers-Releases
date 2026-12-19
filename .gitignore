@@ -1,0 +1,8 @@
+# Only publish the landing page and feedback forms. Use release assets for builds.
+*
+!/.gitignore
+!/README.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.yml
+!/.github/ISSUE_TEMPLATE/feature_request.yml

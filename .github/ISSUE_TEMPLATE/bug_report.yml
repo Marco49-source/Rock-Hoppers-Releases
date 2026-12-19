@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a crash, unexpected behavior, or a display problem.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check existing issues first. This report will be public. Remove personal details and local file paths from logs and screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Copy the version from the window title or download name.
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version and display settings
+      placeholder: "Windows 11, 1920 × 1080, 125% scaling"
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include the panel, mission, time speed, and actions that led to it. If it only happened once, tell us what you remember.
+      placeholder: |
+        1. Dock at an asteroid.
+        2. Open Operations and select a vein.
+        3. Assign a crew member.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any error message and whether the game continued running.
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once so far
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or crash details
+      description: Attach a screenshot or paste the relevant part of the error log if available.

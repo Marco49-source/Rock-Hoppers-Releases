@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing system.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing requests first and keep each issue focused on one idea. This discussion is public.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the game would change?
+      options:
+        - Navigation and sensors
+        - Crew and medical care
+        - Boarding and salvage
+        - Mining and extraction
+        - Stations, cargo, and trading
+        - Contracts and communications
+        - Interface and accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe a situation in the game and what gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should it work?
+      description: Walk us through an example of what a player would see or do.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What would this change for players?
+      description: Consider decisions, difficulty, or tradeoffs. Include alternatives if you have any.
