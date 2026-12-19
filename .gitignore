@@ -6,3 +6,9 @@
 !/.github/ISSUE_TEMPLATE/
 !/.github/ISSUE_TEMPLATE/bug_report.yml
 !/.github/ISSUE_TEMPLATE/feature_request.yml
+!/index.md
+!/MANUAL.md
+!/ROADMAP.md
+!/CHANGELOG.md
+!/_layouts/
+!/_layouts/default.html
